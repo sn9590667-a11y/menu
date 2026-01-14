@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f1e1;
+            color: #4a2619;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        header {
+            text-align: center;
+            padding: 10px 0;
+            font-size: 24px;
+            font-weight: bold;
+            color: #922b21;
+            border-bottom: 3px solid #922b21;
+            margin-bottom: 20px;
+        }
+        section {
+            margin-bottom: 25px;
+        }
+        h2 {
+            color: #922b21;
+            border-bottom: 2px solid #922b21;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td, th {
+            padding: 8px 6px;
+            border-bottom: 1px solid #d3c7b3;
+            vertical-align: top;
+        }
+        th {
+            text-align: left;
+            background-color: #efded3;
+        }
+        .price {
+            text-align: right;
+            white-space: nowrap;
+        }
+        .half-full {
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <header>Our Menu</header>
+    
+    <section>
+        <h2>Tea & Coffee</h2>
+        <table>
+            <tbody>
+                <tr><td>Tea</td><td class="price">20</td></tr>
+                <tr><td>Black Tea</td><td class="price">15</td></tr>
+                <tr><td>Lemon Tea</td><td class="price">25</td></tr>
+                <tr><td>Green Tea</td><td class="price">25</td></tr>
+                <tr><td>Elaichi Tea</td><td class="price">20</td></tr>
+                <tr><td>Ginger Lemon Honey Tea</td><td class="price">35</td></tr>
+                <tr><td>Milk Coffee</td><td class="price">60</td></tr>
+                <tr><td>Hot Chocolate</td><td class="price">80</td></tr>
+                <tr><td>Cold Coffee</td><td class="price">150</td></tr>
+                <tr><td>Ice Tea</td><td class="price">170</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Mojito</h2>
+        <table>
+            <tbody>
+                <tr><td>Mint Mojito</td><td class="price">180</td></tr>
+                <tr><td>Watermelon Mojito</td><td class="price">180</td></tr>
+                <tr><td>Strawberry Mojito</td><td class="price">180</td></tr>
+                <tr><td>Green Apple Mojito</td><td class="price">190</td></tr>
+                <tr><td>Lemon Soda Mojito</td><td class="price">80</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Soup</h2>
+        <table>
+            <tbody>
+                <tr><td>Veg. Soup</td><td class="price">80</td></tr>
+                <tr><td>Hot & Sour Soup</td><td class="price">100</td></tr>
+                <tr><td>Veg. Manchow Soup</td><td class="price">100</td></tr>
+                <tr><td>Chicken Soup</td><td class="price">120</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Pizza</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>S</th>
+                    <th>M</th>
+                    <th>L</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Capsicum Pizza</td><td class="price">90</td><td class="price">130</td><td class="price">170</td></tr>
+                <tr><td>Margherita Pizza</td><td class="price">100</td><td class="price">140</td><td class="price">190</td></tr>
+                <tr><td>Onion Capsicum Pizza</td><td class="price">100</td><td class="price">140</td><td class="price">190</td></tr>
+                <tr><td>Sweet Corn Pizza</td><td class="price">110</td><td class="price">160</td><td class="price">199</td></tr>
+                <tr><td>Onion Paneer Pizza</td><td class="price">110</td><td class="price">160</td><td class="price">199</td></tr>
+                <tr><td>Farm House Pizza</td><td class="price">120</td><td class="price">180</td><td class="price">260</td></tr>
+                <tr><td>Chicken Cheese Pizza</td><td class="price">180</td><td class="price">349</td><td class="price">499</td></tr>
+                <tr><td>Chicken Onion Pizza</td><td class="price">160</td><td class="price">310</td><td class="price">429</td></tr>
+                <tr><td>Negi Ji Special Pizza</td><td class="price">199</td><td class="price">399</td><td class="price">599</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Bread</h2>
+        <table>
+            <tbody>
+                <tr><td>Plain Garlic Bread</td><td class="price">80</td></tr>
+                <tr><td>Cheese Garlic Bread</td><td class="price">110</td></tr>
+                <tr><td>Sweet Corn Garlic Bread</td><td class="price">140</td></tr>
+                <tr><td>Paneer Tikka Garlic Bread</td><td class="price">160</td></tr>
+                <tr><td>Chicken Cheese Garlic Bread</td><td class="price">180</td></tr>
+                <tr><td>Negi Ji Spl. Garlic Bread Veg.</td><td class="price">240</td></tr>
+                <tr><td>Negi Ji Spl. Garlic Bread Non Veg.</td><td class="price">310</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>French Fries</h2>
+        <table>
+            <tbody>
+                <tr><td>Plain Fries</td><td class="price">90</td></tr>
+                <tr><td>Cheese Fries</td><td class="price">110</td></tr>
+                <tr><td>Peri-Peri Fries</td><td class="price">120</td></tr>
+                <tr><td>Potato Veggies</td><td class="price">140</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Snacks</h2>
+        <h3>Momos (Half / Full)</h3>
+        <table>
+            <tbody>
+                <tr><td>Veg Momos + Soup</td><td class="half-full">70 / 120</td></tr>
+                <tr><td>Chicken Momos + Soup</td><td class="half-full">90 / 160</td></tr>
+                <tr><td>Juicy Mutton Momos + Soup</td><td class="half-full">120 / 220</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Spring Roll</h3>
+        <table>
+            <tbody>
+                <tr><td>Veg. Spring Roll</td><td class="half-full">50 / 80</td></tr>
+                <tr><td>Paneer Spring Roll</td><td class="half-full">70 / 120</td></tr>
+                <tr><td>Noodles Spring Roll</td><td class="half-full">50 / 80</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Chinese</h3>
+        <table>
+            <tbody>
+                <tr><td>Chilly Paneer</td><td class="half-full">120 / 220</td></tr>
+                <tr><td>Chilly Chicken</td><td class="half-full">160 / 299</td></tr>
+                <tr><td>Veg. Manchurian</td><td class="half-full">130 / 240</td></tr>
+                <tr><td>Honey Chilly Potato</td><td class="half-full">100 / 180</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Burger</h3>
+        <table>
+            <tbody>
+                <tr><td>Classic Burger</td><td class="price">70</td></tr>
+                <tr><td>Cheese Burger</td><td class="price">80</td></tr>
+                <tr><td>Aloo Tikki Burger</td><td class="price">120</td></tr>
+                <tr><td>Chicken Cheese Burger</td><td class="price">160</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Sandwich</h3>
+        <table>
+            <tbody>
+                <tr><td>Veg. Sandwich</td><td class="price">90</td></tr>
+                <tr><td>Veg. Grill Sandwich</td><td class="price">110</td></tr>
+                <tr><td>Chicken Sandwich</td><td class="price">190</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Pasta</h3>
+        <table>
+            <tbody>
+                <tr><td>Red Sauce Pasta Veg.</td><td class="price">170</td></tr>
+                <tr><td>White Sauce Pasta Veg.</td><td class="price">180</td></tr>
+                <tr><td>Chicken Pasta</td><td class="price">210</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Noodles</h2>
+        <table>
+            <tbody>
+                <tr><td>Veg. Noodles</td><td class="half-full">70 / 120</td></tr>
+                <tr><td>Chicken Noodles</td><td class="half-full">90 / 160</td></tr>
+                <tr><td>Egg Noodles</td><td class="half-full">80 / 140</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Maggi</h2>
+        <table>
+            <tbody>
+                <tr><td>Plain Maggi</td><td class="price">40</td></tr>
+                <tr><td>Veg. Maggi</td><td class="price">60</td></tr>
+                <tr><td>Paneer Maggi</td><td class="price">70</td></tr>
+                <tr><td>Egg Maggi</td><td class="price">90</td></tr>
+                <tr><td>Chicken Maggi</td><td class="price">110</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Main Course</h2>
+        <table>
+            <tbody>
+                <tr><td>Rajma</td><td class="price">180</td></tr>
+                <tr><td>Dal Tadka</td><td class="price">150</td></tr>
+                <tr><td>Dal Makhni</td><td class="price">220</td></tr>
+                <tr><td>Kadhai Paneer</td><td class="price">250</td></tr>
+                <tr><td>Paneer Butter Masala</td><td class="price">200</td></tr>
+                <tr><td>Mutter Paneer</td><td class="price">160</td></tr>
+                <tr><td>Mutter Mushroom</td><td class="price">180</td></tr>
+                <tr><td>Mix Veg.</td><td class="price">199</td></tr>
+                <tr><td>Kadhai Chicken</td><td class="price">400</td></tr>
+                <tr><td>Chicken Masala</td><td class="price">350</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Roti</h2>
+        <table>
+            <tbody>
+                <tr><td>Plain Roti</td><td class="price">12</td></tr>
+                <tr><td>Butter Roti</td><td class="price">18</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Rice</h2>
+        <table>
+            <tbody>
+                <tr><td>Plain Rice</td><td class="price">80</td></tr>
+                <tr><td>Jeera Rice</td><td class="price">110</td></tr>
+                <tr><td>Veg. Fried Rice</td><td class="price">130</td></tr>
+                <tr><td>Chicken Fried Rice</td><td class="price">180</td></tr>
+                <tr><td>Egg Fried Rice</td><td class="price">160</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Siddu</h2>
+        <table>
+            <tbody>
+                <tr><td>Dry Fruit Siddu</td><td class="price">120</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+</body>
+</html>
